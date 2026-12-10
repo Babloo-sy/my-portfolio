@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="A portfolio of responsive websites and web design projects for small businesses.">
+
+<title>My Web Portfolio | Website Designer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #111210;
+  --surface: #1c1d19;
+  --gold: #d8ad69;
+  --white: #f5f3ed;
+  --muted: #aaa99f;
+  --border: rgba(216,173,105,.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 85px 0;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading span {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font: 700 clamp(30px, 5vw, 44px) 'Playfair Display', serif;
+  margin: 10px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 600px;
+  margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(17,18,16,.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.navbar {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font: 700 23px 'Playfair Display', serif;
+  color: var(--gold);
+}
+
+.logo small {
+  display: block;
+  font: 10px 'DM Sans', sans-serif;
+  color: var(--muted);
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 14px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-btn {
+  background: var(--gold);
+  color: #171510 !important;
+  padding: 10px 18px;
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--gold);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 80% 45%, rgba(216,173,105,.15), transparent 40%),
+    linear-gradient(120deg, #111210, #1e1d18);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+  max-width: 760px;
+  padding: 90px 0;
+}
+
+.hero-label {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font: 800 clamp(42px, 7vw, 72px) 'Playfair Display', serif;
+  line-height: 1.13;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 600px;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #171510;
+  padding: 13px 24px;
+  border-radius: 3px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #edca91;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 12px 23px;
+  border-radius: 3px;
+  margin-left: 10px;
+  transition: .3s;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: #171510;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-text h2 {
+  font: 700 38px 'Playfair Display', serif;
+  margin: 12px 0 18px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.about-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 35px;
+}
+
+.about-box h3 {
+  font: 600 25px 'Playfair Display', serif;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.about-box p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* SERVICES */
+
+.services-section {
+  background: #191a17;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 28px;
+  border-radius: 6px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.service-icon {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.service-card h3 {
+  font: 600 21px 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.project-visual {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.project-visual.anvi {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(75,126,190,.4), transparent 35%),
+    linear-gradient(135deg, #101d38, #162d4d);
+}
+
+.project-visual.royal {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(216,173,105,.3), transparent 35%),
+    linear-gradient(135deg, #231c12, #4a321b);
+}
+
+.project-visual h3 {
+  font: 700 30px 'Playfair Display', serif;
+}
+
+.project-visual p {
+  color: #e5d9c7;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-top: 7px;
+}
+
+.project-info {
+  padding: 25px;
+}
+
+.project-tag {
+  display: inline-block;
+  color: var(--gold);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 11px;
+  font-size: 11px;
+  margin-bottom: 13px;
+}
+
+.project-info h3 {
+  font: 600 24px 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.project-link {
+  display: inline-block;
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 14px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 3px;
+}
+
+.project-link:hover {
+  color: white;
+}
+
+/* PROCESS */
+
+.process-section {
+  background: #191a17;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.process-card {
+  border-left: 2px solid var(--gold);
+  padding: 10px 20px;
+}
+
+.process-card span {
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.process-card h3 {
+  font: 600 21px 'Playfair Display', serif;
+  margin: 9px 0;
+}
+
+.process-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background:
+    radial-gradient(circle at 90% 20%, rgba(216,173,105,.18), transparent 40%),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+  padding: 55px 25px;
+}
+
+.contact-box h2 {
+  font: 700 clamp(30px, 5vw, 43px) 'Playfair Display', serif;
+  margin: 12px 0;
+}
+
+.contact-box p {
+  color: var(--muted);
+  max-width: 580px;
+  margin: 0 auto 25px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b0c0a;
+  border-top: 1px solid var(--border);
+  padding: 28px 0;
+  text-align: center;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #111210;
+    padding: 25px;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .services-grid,
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 560px) {
+  section {
+    padding: 65px 0;
+  }
+
+  .hero {
+    min-height: 540px;
+  }
+
+  .hero-content {
+    padding: 70px 0;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .btn-outline {
+    margin: 12px 0 0;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    height: 200px;
+  }
+
+  .about-text h2 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      MY WEB PORTFOLIO
+      <small>DESIGN • BUILD • CREATE</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-btn">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+
+      <span class="hero-label">WELCOME TO MY PORTFOLIO</span>
+
+      <h1>
+        I Build Modern<br>
+        <span>Websites For</span><br>
+        Businesses.
+      </h1>
+
+      <p>
+        I create clean, modern and mobile-friendly website
+        experiences for businesses. Explore my projects
+        and see the kind of websites I build.
+      </p>
+
+      <a href="#projects" class="btn">Explore My Work</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-text">
+      <span class="gold">ABOUT ME</span>
+
+      <h2>Building Websites With Creativity And Technology</h2>
+
+      <p>
+        Welcome to my web development portfolio.
+        I am learning and building practical websites
+        with the help of modern web technologies and AI tools.
+      </p>
+
+      <p>
+        My focus is on creating responsive, attractive
+        and easy-to-use websites for small businesses
+        and different types of services.
+      </p>
+    </div>
+
+    <div class="about-box">
+      <h3>My Approach</h3>
+      <p>
+        Every business is different. My goal is to understand
+        the purpose of a website and create a simple,
+        useful and professional online presence for it.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services-section" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>WHAT I CAN BUILD</span>
+      <h2>My Services</h2>
+      <p>Website concepts and services I am developing through practical projects.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">💼</div>
+        <h3>Business Websites</h3>
+        <p>Professional websites for shops, local businesses and service providers.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🍽️</div>
+        <h3>Restaurant Websites</h3>
+        <p>Restaurant pages with food menus, photos and information about the venue.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🏨</div>
+        <h3>Hotel Websites</h3>
+        <p>Modern hotel website concepts with rooms, galleries and contact details.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Mobile-Friendly Design</h3>
+        <p>Responsive layouts designed to work across mobile phones and computers.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Landing Pages</h3>
+        <p>Focused web pages for services, products and business promotions.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">⚙️</div>
+        <h3>Website Updates</h3>
+        <p>Content, layout and design improvements for existing websites.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>MY WORK</span>
+      <h2>Featured Projects</h2>
+      <p>Explore my live website projects and sample designs.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- REAL BUSINESS WEBSITE -->
+
+      <article class="project-card">
+
+        <div class="project-visual anvi">
+          <div>
+            <h3>Anvi Mobile</h3>
+            <p>MOBILE • REPAIR • MP ONLINE</p>
+          </div>
+        </div>
+
+        <div class="project-info">
+          <span class="project-tag">Real Business Website</span>
+
+          <h3>Anvi Mobile and MP Online</h3>
+
+          <p>
+            A business website for mobile repairing,
+            mobile accessories and MP Online services.
+          </p>
+
+          <a
+            class="project-link"
+            href="https://babloo-sy.github.io/anvi-mobile-and-mp-online/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Visit Live Website →
+          </a>
+        </div>
+
+      </article>
+
+      <!-- DEMO WEBSITE -->
+
+      <article class="project-card">
+
+        <div class="project-visual royal">
+          <div>
+            <h3>Royal Spice</h3>
+            <p>CAFE • FOOD • DINING</p>
+          </div>
+        </div>
+
+        <div class="project-info">
+          <span class="project-tag">Demo Project</span>
+
+          <h3>Royal Spice Restaurant</h3>
+
+          <p>
+            A sample restaurant website concept with
+            restaurant photos, interior design and food menu.
+          </p>
+
+          <a
+            class="project-link"
+            href="https://babloo-sy.github.io/royal-spice-restaurent/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Visit Demo Website →
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>HOW I WORK</span>
+      <h2>My Working Process</h2>
+      <p>A simple process for planning and creating a website.</p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <span>STEP 01</span>
+        <h3>Understand</h3>
+        <p>Understand the business, its audience and website requirements.</p>
+      </div>
+
+      <div class="process-card">
+        <span>STEP 02</span>
+        <h3>Design & Build</h3>
+        <p>Create the website layout, content and responsive design.</p>
+      </div>
+
+      <div class="process-card">
+        <span>STEP 03</span>
+        <h3>Test & Publish</h3>
+        <p>Check the website on different screens and prepare it for publishing.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="container">
+
+    <div class="contact-box">
+      <span class="gold">LET'S CONNECT</span>
+
+      <h2>Have A Website Idea?</h2>
+
+      <p>
+        If you need a website for your business,
+        you can get in touch to discuss your requirements.
+      </p>
+
+      <p>
+        Contact details will be added here before
+        this portfolio is shared publicly.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+    <p>
+      © <span id="year"></span> My Web Portfolio.
+      Built with HTML, CSS and JavaScript.
+    </p>
+  </div>
+</footer>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
